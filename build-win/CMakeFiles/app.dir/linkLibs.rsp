@@ -1,0 +1,1 @@
+ libglad.a "_deps/glfw-build/src/libglfw3.a" "_deps/glm-build/glm/libglm.a" -lopengl32 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

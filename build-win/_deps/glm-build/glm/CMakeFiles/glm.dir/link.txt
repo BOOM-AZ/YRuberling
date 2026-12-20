@@ -1,0 +1,2 @@
+/opt/homebrew/bin/x86_64-w64-mingw32-ar qc libglm.a CMakeFiles/glm.dir/detail/glm.cpp.obj
+/opt/homebrew/bin/x86_64-w64-mingw32-ranlib libglm.a

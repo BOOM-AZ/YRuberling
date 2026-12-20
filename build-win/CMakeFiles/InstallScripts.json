@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/boom/szxdcfvgbj/build-win/cmake_install.cmake",
+		"/Users/boom/szxdcfvgbj/build-win/_deps/glfw-build/cmake_install.cmake",
+		"/Users/boom/szxdcfvgbj/build-win/_deps/glfw-build/src/cmake_install.cmake",
+		"/Users/boom/szxdcfvgbj/build-win/_deps/glm-build/cmake_install.cmake",
+		"/Users/boom/szxdcfvgbj/build-win/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
